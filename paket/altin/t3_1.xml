@@ -1,0 +1,43 @@
+<?xml version="1.0" ?>
+<weather>
+  <location>Istanbul</location>
+  <wind>
+    <speed_kmh>25</speed_kmh>
+    <direction>northwest</direction>
+  </wind>
+  <alerts>
+    <alert>yellow warning for strong winds</alert>
+  </alerts>
+  <forecast>
+    <day>
+      <date>2026-10-25</date>
+      <low_c>14</low_c>
+      <high_c>20</high_c>
+      <precip_pct>30</precip_pct>
+    </day>
+    <day>
+      <date>2026-10-26</date>
+      <low_c>12</low_c>
+      <high_c>17</high_c>
+      <precip_pct>60</precip_pct>
+    </day>
+    <day>
+      <date>2026-10-27</date>
+      <low_c>11</low_c>
+      <high_c>15</high_c>
+      <precip_pct>45</precip_pct>
+    </day>
+    <day>
+      <date>2026-10-28</date>
+      <low_c>13</low_c>
+      <high_c>18</high_c>
+      <precip_pct>20</precip_pct>
+    </day>
+    <day>
+      <date>2026-10-29</date>
+      <low_c>15</low_c>
+      <high_c>22</high_c>
+      <precip_pct>10</precip_pct>
+    </day>
+  </forecast>
+</weather>

@@ -1,0 +1,43 @@
+<?xml version="1.0" ?>
+<weather>
+  <location>Lisbon</location>
+  <wind>
+    <speed_kmh>21</speed_kmh>
+    <direction>southeast</direction>
+  </wind>
+  <alerts>
+    <alert>orange warning for coastal flooding</alert>
+  </alerts>
+  <forecast>
+    <day>
+      <date>2025-03-10</date>
+      <low_c>9</low_c>
+      <high_c>16</high_c>
+      <precip_pct>70</precip_pct>
+    </day>
+    <day>
+      <date>2025-03-11</date>
+      <low_c>8</low_c>
+      <high_c>14</high_c>
+      <precip_pct>85</precip_pct>
+    </day>
+    <day>
+      <date>2025-03-12</date>
+      <low_c>10</low_c>
+      <high_c>17</high_c>
+      <precip_pct>40</precip_pct>
+    </day>
+    <day>
+      <date>2025-03-13</date>
+      <low_c>11</low_c>
+      <high_c>19</high_c>
+      <precip_pct>15</precip_pct>
+    </day>
+    <day>
+      <date>2025-03-14</date>
+      <low_c>12</low_c>
+      <high_c>20</high_c>
+      <precip_pct>5</precip_pct>
+    </day>
+  </forecast>
+</weather>

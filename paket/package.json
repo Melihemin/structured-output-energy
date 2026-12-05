@@ -1,0 +1,10 @@
+{
+  "name": "enerji-benchmark-paket",
+  "version": "1.0.0",
+  "description": "Altin cevap dogrulama ve puanlama araclari (TONL ve TOON resmi araclari)",
+  "dependencies": {
+    "@toon-format/cli": "4.4.0",
+    "tonl": "2.5.2"
+  },
+  "private": true
+}

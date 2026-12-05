@@ -1,0 +1,15 @@
+kosular/
+arsiv/
+oturum_*/
+oturum_gecmisi.json
+ayar_kilidi_kayit.json
+istem_tokenlari.csv
+kontrol_*.json
+genel/
+.venv/
+__pycache__/
+*.pyc
+paket/node_modules/
+paket/_gecici/
+.DS_Store
+*.tmp

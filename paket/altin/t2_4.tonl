@@ -1,0 +1,10 @@
+#version 1.0
+root{category,name,price,specs}:
+  category: audio
+  name: Bose QuietComfort 45
+  price: 329
+  specs[4]{name,value}:
+    battery life,24 h
+    driver size,40 mm
+    frequency response,20 Hz - 20 kHz
+    connectivity standard,Bluetooth 5.1

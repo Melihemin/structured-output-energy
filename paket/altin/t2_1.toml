@@ -1,0 +1,15 @@
+name = "Lenovo ThinkPad X1 Carbon"
+price = 1349
+category = "computers"
+
+[[specs]]
+name = "display size"
+value = "14 inch"
+
+[[specs]]
+name = "processor"
+value = "Intel Core Ultra 7"
+
+[[specs]]
+name = "weight"
+value = "1.12 kg"

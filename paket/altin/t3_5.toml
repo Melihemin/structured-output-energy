@@ -1,0 +1,36 @@
+location = "Sydney"
+alerts = ["yellow warning for high UV index"]
+
+[wind]
+speed_kmh = 20
+direction = "southwest"
+
+[[forecast]]
+date = "2026-12-21"
+low_c = 18
+high_c = 28
+precip_pct = 5
+
+[[forecast]]
+date = "2026-12-22"
+low_c = 19
+high_c = 30
+precip_pct = 0
+
+[[forecast]]
+date = "2026-12-23"
+low_c = 20
+high_c = 32
+precip_pct = 0
+
+[[forecast]]
+date = "2026-12-24"
+low_c = 17
+high_c = 26
+precip_pct = 25
+
+[[forecast]]
+date = "2026-12-25"
+low_c = 15
+high_c = 23
+precip_pct = 40

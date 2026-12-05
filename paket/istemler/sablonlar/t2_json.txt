@@ -1,0 +1,32 @@
+Read the text below and extract the product as a record with the fields name, price, category and specs, where specs is a list of records with the fields name and value, and each spec value is copied as text, including any unit.
+
+Format: JSON (RFC 8259), indented with two spaces.
+An object is written as {"key": value, ...} and a list as [value, ...]; keys and text values use double quotes.
+Numbers are written without quotes, items are separated by commas, and an empty list is written as [].
+Top level: a single object, with no wrapper key.
+
+Example input:
+The Kestrel Ridge 30 is a hiking backpack in the outdoor category, priced at 129.
+It features a volume of 30 liters and a frame material of aluminum.
+
+Example output:
+{
+  "name": "Kestrel Ridge 30",
+  "price": 129,
+  "category": "outdoor",
+  "specs": [
+    {
+      "name": "volume",
+      "value": "30 liters"
+    },
+    {
+      "name": "frame material",
+      "value": "aluminum"
+    }
+  ]
+}
+
+Rules: write dates as YYYY-MM-DD, write numeric fields as plain numbers without units, copy text values exactly as they appear in the input, leaving out any a, an or the placed before a value but never removing anything from the value itself, and output only the document with no explanation and no Markdown code fences.
+
+Input:
+{INPUT}

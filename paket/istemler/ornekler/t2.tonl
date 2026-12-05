@@ -1,0 +1,8 @@
+#version 1.0
+root{category,name,price,specs}:
+  category: outdoor
+  name: Kestrel Ridge 30
+  price: 129
+  specs[2]{name,value}:
+    volume,30 liters
+    frame material,aluminum

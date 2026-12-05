@@ -1,0 +1,5 @@
+#version 1.0
+root[3]{name,role,start_date}:
+  Jordan Blake,product manager,2026-01-12
+  Sofia Reyes,UX designer,2026-02-03
+  Marcus Hill,data scientist,2026-03-17

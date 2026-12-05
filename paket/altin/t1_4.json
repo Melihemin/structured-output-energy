@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Samuel Kang",
+    "role": "research scientist",
+    "start_date": "2026-01-19"
+  },
+  {
+    "name": "Fatima Al-Rashid",
+    "role": "lab technician",
+    "start_date": "2026-02-04"
+  },
+  {
+    "name": "Tobias Werner",
+    "role": "data engineer",
+    "start_date": "2026-02-28"
+  },
+  {
+    "name": "Amara Diallo",
+    "role": "bioinformatics analyst",
+    "start_date": "2026-03-11"
+  },
+  {
+    "name": "Yuki Tanaka",
+    "role": "computational biologist",
+    "start_date": "2026-04-02"
+  },
+  {
+    "name": "Rosa Fernandez",
+    "role": "clinical researcher",
+    "start_date": "2026-04-25"
+  }
+]

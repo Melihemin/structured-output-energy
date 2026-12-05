@@ -1,0 +1,13 @@
+#version 1.0
+root{alerts,forecast,location,wind}:
+  alerts[1]: orange warning for fog
+  forecast[5]{date,high_c,low_c,precip_pct}:
+    2026-09-11,14,8,50
+    2026-09-12,18,10,10
+    2026-09-13,19,11,5
+    2026-09-14,13,7,70
+    2026-09-15,16,9,35
+  location: Berlin
+  wind{direction,speed_kmh}:
+    direction: south
+    speed_kmh: 18

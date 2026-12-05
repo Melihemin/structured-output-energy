@@ -1,0 +1,4 @@
+Weather report for Berlin as of 2026-09-10.
+Wind is blowing from the south at 18 km/h.
+An orange warning for fog is in effect.
+Five-day forecast: 2026-09-11 low 8 high 14 precipitation 50%, 2026-09-12 low 10 high 18 precipitation 10%, 2026-09-13 low 11 high 19 precipitation 5%, 2026-09-14 low 7 high 13 precipitation 70%, 2026-09-15 low 9 high 16 precipitation 35%.

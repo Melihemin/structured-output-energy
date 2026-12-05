@@ -1,0 +1,39 @@
+[[person]]
+name = "Ben Carter"
+role = "sales representative"
+start_date = "2026-01-08"
+
+[[person]]
+name = "Nadia Ivanova"
+role = "key account manager"
+start_date = "2026-01-22"
+
+[[person]]
+name = "Carlos Mendez"
+role = "regional sales lead"
+start_date = "2026-02-05"
+
+[[person]]
+name = "Ingrid Holm"
+role = "sales representative"
+start_date = "2026-02-19"
+
+[[person]]
+name = "Patrick Okafor"
+role = "business development manager"
+start_date = "2026-03-03"
+
+[[person]]
+name = "Mei Lin"
+role = "sales operations analyst"
+start_date = "2026-03-18"
+
+[[person]]
+name = "Tariq Hassan"
+role = "regional sales lead"
+start_date = "2026-04-01"
+
+[[person]]
+name = "Julia Becker"
+role = "key account manager"
+start_date = "2026-04-16"

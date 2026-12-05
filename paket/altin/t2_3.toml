@@ -1,0 +1,23 @@
+name = "Sony Alpha 7 IV"
+price = 2499
+category = "photography"
+
+[[specs]]
+name = "sensor resolution"
+value = "33 MP"
+
+[[specs]]
+name = "maximum video resolution"
+value = "4K"
+
+[[specs]]
+name = "battery life"
+value = "520 shots"
+
+[[specs]]
+name = "shutter speed"
+value = "1/8000 s"
+
+[[specs]]
+name = "body weight"
+value = "658 g"

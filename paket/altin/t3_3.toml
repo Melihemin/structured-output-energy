@@ -1,0 +1,36 @@
+location = "Tokyo"
+alerts = []
+
+[wind]
+speed_kmh = 12
+direction = "east"
+
+[[forecast]]
+date = "2026-07-16"
+low_c = 24
+high_c = 33
+precip_pct = 20
+
+[[forecast]]
+date = "2026-07-17"
+low_c = 25
+high_c = 35
+precip_pct = 5
+
+[[forecast]]
+date = "2026-07-18"
+low_c = 26
+high_c = 34
+precip_pct = 15
+
+[[forecast]]
+date = "2026-07-19"
+low_c = 23
+high_c = 31
+precip_pct = 40
+
+[[forecast]]
+date = "2026-07-20"
+low_c = 22
+high_c = 29
+precip_pct = 55

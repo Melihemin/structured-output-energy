@@ -1,0 +1,4 @@
+Weather report for Lisbon as of 2025-03-09.
+Wind is blowing from the southeast at 21 km/h.
+An orange warning for coastal flooding is in effect.
+Five-day forecast: 2025-03-10 low 9 high 16 precipitation 70%, 2025-03-11 low 8 high 14 precipitation 85%, 2025-03-12 low 10 high 17 precipitation 40%, 2025-03-13 low 11 high 19 precipitation 15%, 2025-03-14 low 12 high 20 precipitation 5%.

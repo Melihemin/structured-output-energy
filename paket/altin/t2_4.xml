@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+<product>
+  <name>Bose QuietComfort 45</name>
+  <price>329</price>
+  <category>audio</category>
+  <specs>
+    <spec>
+      <name>battery life</name>
+      <value>24 h</value>
+    </spec>
+    <spec>
+      <name>driver size</name>
+      <value>40 mm</value>
+    </spec>
+    <spec>
+      <name>frequency response</name>
+      <value>20 Hz - 20 kHz</value>
+    </spec>
+    <spec>
+      <name>connectivity standard</name>
+      <value>Bluetooth 5.1</value>
+    </spec>
+  </specs>
+</product>

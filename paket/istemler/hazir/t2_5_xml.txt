@@ -1,0 +1,34 @@
+Read the text below and extract the product as a record with the fields name, price, category and specs, where specs is a list of records with the fields name and value, and each spec value is copied as text, including any unit.
+
+Format: XML 1.0 with the declaration <?xml version="1.0" ?>, indented with two spaces.
+Each field is an element named after the field; a list is an element that contains one child element per item.
+Values are written as element text without attributes, and an empty list is an empty element.
+Top level: the root element is <product>, and each item of specs is a <spec> element.
+
+Example input:
+The Kestrel Ridge 30 is a hiking backpack in the outdoor category, priced at 129.
+It features a volume of 30 liters and a frame material of aluminum.
+
+Example output:
+<?xml version="1.0" ?>
+<product>
+  <name>Kestrel Ridge 30</name>
+  <price>129</price>
+  <category>outdoor</category>
+  <specs>
+    <spec>
+      <name>volume</name>
+      <value>30 liters</value>
+    </spec>
+    <spec>
+      <name>frame material</name>
+      <value>aluminum</value>
+    </spec>
+  </specs>
+</product>
+
+Rules: write dates as YYYY-MM-DD, write numeric fields as plain numbers without units, copy text values exactly as they appear in the input, leaving out any a, an or the placed before a value but never removing anything from the value itself, and output only the document with no explanation and no Markdown code fences.
+
+Input:
+The Garmin Fenix 8 is a GPS smartwatch in the wearables category, priced at 799.
+Key specifications are a display size of 1.4 inch, a battery life of 18 days, a water resistance rating of 10 ATM, a weight of 89 g, and a GPS accuracy of 2.5 m.

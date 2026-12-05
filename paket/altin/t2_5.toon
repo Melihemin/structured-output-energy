@@ -1,0 +1,9 @@
+name: Garmin Fenix 8
+price: 799
+category: wearables
+specs[5]{name,value}:
+  display size,1.4 inch
+  battery life,18 days
+  water resistance rating,10 ATM
+  weight,89 g
+  GPS accuracy,2.5 m

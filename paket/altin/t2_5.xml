@@ -1,0 +1,28 @@
+<?xml version="1.0" ?>
+<product>
+  <name>Garmin Fenix 8</name>
+  <price>799</price>
+  <category>wearables</category>
+  <specs>
+    <spec>
+      <name>display size</name>
+      <value>1.4 inch</value>
+    </spec>
+    <spec>
+      <name>battery life</name>
+      <value>18 days</value>
+    </spec>
+    <spec>
+      <name>water resistance rating</name>
+      <value>10 ATM</value>
+    </spec>
+    <spec>
+      <name>weight</name>
+      <value>89 g</value>
+    </spec>
+    <spec>
+      <name>GPS accuracy</name>
+      <value>2.5 m</value>
+    </spec>
+  </specs>
+</product>

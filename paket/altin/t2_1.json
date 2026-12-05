@@ -1,0 +1,19 @@
+{
+  "name": "Lenovo ThinkPad X1 Carbon",
+  "price": 1349,
+  "category": "computers",
+  "specs": [
+    {
+      "name": "display size",
+      "value": "14 inch"
+    },
+    {
+      "name": "processor",
+      "value": "Intel Core Ultra 7"
+    },
+    {
+      "name": "weight",
+      "value": "1.12 kg"
+    }
+  ]
+}

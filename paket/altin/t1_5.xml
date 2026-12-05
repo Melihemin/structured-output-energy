@@ -1,0 +1,43 @@
+<?xml version="1.0" ?>
+<people>
+  <person>
+    <name>Ben Carter</name>
+    <role>sales representative</role>
+    <start_date>2026-01-08</start_date>
+  </person>
+  <person>
+    <name>Nadia Ivanova</name>
+    <role>key account manager</role>
+    <start_date>2026-01-22</start_date>
+  </person>
+  <person>
+    <name>Carlos Mendez</name>
+    <role>regional sales lead</role>
+    <start_date>2026-02-05</start_date>
+  </person>
+  <person>
+    <name>Ingrid Holm</name>
+    <role>sales representative</role>
+    <start_date>2026-02-19</start_date>
+  </person>
+  <person>
+    <name>Patrick Okafor</name>
+    <role>business development manager</role>
+    <start_date>2026-03-03</start_date>
+  </person>
+  <person>
+    <name>Mei Lin</name>
+    <role>sales operations analyst</role>
+    <start_date>2026-03-18</start_date>
+  </person>
+  <person>
+    <name>Tariq Hassan</name>
+    <role>regional sales lead</role>
+    <start_date>2026-04-01</start_date>
+  </person>
+  <person>
+    <name>Julia Becker</name>
+    <role>key account manager</role>
+    <start_date>2026-04-16</start_date>
+  </person>
+</people>

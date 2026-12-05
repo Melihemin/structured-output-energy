@@ -1,0 +1,36 @@
+location = "New York"
+alerts = ["red warning for heavy snowfall", "yellow warning for icy roads"]
+
+[wind]
+speed_kmh = 32
+direction = "northeast"
+
+[[forecast]]
+date = "2026-11-04"
+low_c = -2
+high_c = 4
+precip_pct = 80
+
+[[forecast]]
+date = "2026-11-05"
+low_c = -4
+high_c = 1
+precip_pct = 65
+
+[[forecast]]
+date = "2026-11-06"
+low_c = -1
+high_c = 6
+precip_pct = 30
+
+[[forecast]]
+date = "2026-11-07"
+low_c = 2
+high_c = 9
+precip_pct = 10
+
+[[forecast]]
+date = "2026-11-08"
+low_c = 3
+high_c = 11
+precip_pct = 5

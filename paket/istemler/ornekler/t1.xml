@@ -1,0 +1,13 @@
+<?xml version="1.0" ?>
+<people>
+  <person>
+    <name>Grace Lindqvist</name>
+    <role>graphic designer</role>
+    <start_date>2025-06-02</start_date>
+  </person>
+  <person>
+    <name>Hugo Brennan</name>
+    <role>project coordinator</role>
+    <start_date>2025-07-14</start_date>
+  </person>
+</people>

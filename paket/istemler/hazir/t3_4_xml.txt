@@ -1,0 +1,65 @@
+Read the text below and extract the weather report as a record with the fields location, wind (with speed_kmh and direction), alerts (a list of alert texts, one item per warning, empty if there are none) and forecast (a list of days with date, low_c, high_c and precip_pct).
+
+Format: XML 1.0 with the declaration <?xml version="1.0" ?>, indented with two spaces.
+Each field is an element named after the field; a list is an element that contains one child element per item.
+Values are written as element text without attributes, and an empty list is an empty element.
+Top level: the root element is <weather>; each alert is an <alert> element and each forecast day a <day> element.
+
+Example input:
+Weather report for Lisbon as of 2025-03-09.
+Wind is blowing from the southeast at 21 km/h.
+An orange warning for coastal flooding is in effect.
+Five-day forecast: 2025-03-10 low 9 high 16 precipitation 70%, 2025-03-11 low 8 high 14 precipitation 85%, 2025-03-12 low 10 high 17 precipitation 40%, 2025-03-13 low 11 high 19 precipitation 15%, 2025-03-14 low 12 high 20 precipitation 5%.
+
+Example output:
+<?xml version="1.0" ?>
+<weather>
+  <location>Lisbon</location>
+  <wind>
+    <speed_kmh>21</speed_kmh>
+    <direction>southeast</direction>
+  </wind>
+  <alerts>
+    <alert>orange warning for coastal flooding</alert>
+  </alerts>
+  <forecast>
+    <day>
+      <date>2025-03-10</date>
+      <low_c>9</low_c>
+      <high_c>16</high_c>
+      <precip_pct>70</precip_pct>
+    </day>
+    <day>
+      <date>2025-03-11</date>
+      <low_c>8</low_c>
+      <high_c>14</high_c>
+      <precip_pct>85</precip_pct>
+    </day>
+    <day>
+      <date>2025-03-12</date>
+      <low_c>10</low_c>
+      <high_c>17</high_c>
+      <precip_pct>40</precip_pct>
+    </day>
+    <day>
+      <date>2025-03-13</date>
+      <low_c>11</low_c>
+      <high_c>19</high_c>
+      <precip_pct>15</precip_pct>
+    </day>
+    <day>
+      <date>2025-03-14</date>
+      <low_c>12</low_c>
+      <high_c>20</high_c>
+      <precip_pct>5</precip_pct>
+    </day>
+  </forecast>
+</weather>
+
+Rules: write dates as YYYY-MM-DD, write numeric fields as plain numbers without units, copy text values exactly as they appear in the input, leaving out any a, an or the placed before a value but never removing anything from the value itself, and output only the document with no explanation and no Markdown code fences.
+
+Input:
+Weather report for New York as of 2026-11-03.
+Wind is blowing from the northeast at 32 km/h.
+A red warning for heavy snowfall and a yellow warning for icy roads are in effect.
+Five-day forecast: 2026-11-04 low -2 high 4 precipitation 80%, 2026-11-05 low -4 high 1 precipitation 65%, 2026-11-06 low -1 high 6 precipitation 30%, 2026-11-07 low 2 high 9 precipitation 10%, 2026-11-08 low 3 high 11 precipitation 5%.

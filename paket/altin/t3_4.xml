@@ -1,0 +1,44 @@
+<?xml version="1.0" ?>
+<weather>
+  <location>New York</location>
+  <wind>
+    <speed_kmh>32</speed_kmh>
+    <direction>northeast</direction>
+  </wind>
+  <alerts>
+    <alert>red warning for heavy snowfall</alert>
+    <alert>yellow warning for icy roads</alert>
+  </alerts>
+  <forecast>
+    <day>
+      <date>2026-11-04</date>
+      <low_c>-2</low_c>
+      <high_c>4</high_c>
+      <precip_pct>80</precip_pct>
+    </day>
+    <day>
+      <date>2026-11-05</date>
+      <low_c>-4</low_c>
+      <high_c>1</high_c>
+      <precip_pct>65</precip_pct>
+    </day>
+    <day>
+      <date>2026-11-06</date>
+      <low_c>-1</low_c>
+      <high_c>6</high_c>
+      <precip_pct>30</precip_pct>
+    </day>
+    <day>
+      <date>2026-11-07</date>
+      <low_c>2</low_c>
+      <high_c>9</high_c>
+      <precip_pct>10</precip_pct>
+    </day>
+    <day>
+      <date>2026-11-08</date>
+      <low_c>3</low_c>
+      <high_c>11</high_c>
+      <precip_pct>5</precip_pct>
+    </day>
+  </forecast>
+</weather>

@@ -1,0 +1,16 @@
+<?xml version="1.0" ?>
+<product>
+  <name>Kestrel Ridge 30</name>
+  <price>129</price>
+  <category>outdoor</category>
+  <specs>
+    <spec>
+      <name>volume</name>
+      <value>30 liters</value>
+    </spec>
+    <spec>
+      <name>frame material</name>
+      <value>aluminum</value>
+    </spec>
+  </specs>
+</product>

@@ -1,0 +1,20 @@
+<?xml version="1.0" ?>
+<product>
+  <name>Lenovo ThinkPad X1 Carbon</name>
+  <price>1349</price>
+  <category>computers</category>
+  <specs>
+    <spec>
+      <name>display size</name>
+      <value>14 inch</value>
+    </spec>
+    <spec>
+      <name>processor</name>
+      <value>Intel Core Ultra 7</value>
+    </spec>
+    <spec>
+      <name>weight</name>
+      <value>1.12 kg</value>
+    </spec>
+  </specs>
+</product>

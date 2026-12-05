@@ -1,0 +1,28 @@
+<?xml version="1.0" ?>
+<product>
+  <name>Sony Alpha 7 IV</name>
+  <price>2499</price>
+  <category>photography</category>
+  <specs>
+    <spec>
+      <name>sensor resolution</name>
+      <value>33 MP</value>
+    </spec>
+    <spec>
+      <name>maximum video resolution</name>
+      <value>4K</value>
+    </spec>
+    <spec>
+      <name>battery life</name>
+      <value>520 shots</value>
+    </spec>
+    <spec>
+      <name>shutter speed</name>
+      <value>1/8000 s</value>
+    </spec>
+    <spec>
+      <name>body weight</name>
+      <value>658 g</value>
+    </spec>
+  </specs>
+</product>

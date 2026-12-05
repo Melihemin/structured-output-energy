@@ -1,0 +1,23 @@
+name = "Garmin Fenix 8"
+price = 799
+category = "wearables"
+
+[[specs]]
+name = "display size"
+value = "1.4 inch"
+
+[[specs]]
+name = "battery life"
+value = "18 days"
+
+[[specs]]
+name = "water resistance rating"
+value = "10 ATM"
+
+[[specs]]
+name = "weight"
+value = "89 g"
+
+[[specs]]
+name = "GPS accuracy"
+value = "2.5 m"

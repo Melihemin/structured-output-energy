@@ -1,0 +1,4 @@
+The product team expanded last quarter with several new hires.
+Jordan Blake joined on 2026-01-12 as a product manager.
+Sofia Reyes came on board on 2026-02-03 as a UX designer.
+Marcus Hill started on 2026-03-17 as a data scientist.

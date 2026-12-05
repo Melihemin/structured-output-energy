@@ -1,0 +1,4 @@
+Weather report for Tokyo as of 2026-07-15.
+Wind is blowing from the east at 12 km/h.
+No active weather warnings.
+Five-day forecast: 2026-07-16 low 24 high 33 precipitation 20%, 2026-07-17 low 25 high 35 precipitation 5%, 2026-07-18 low 26 high 34 precipitation 15%, 2026-07-19 low 23 high 31 precipitation 40%, 2026-07-20 low 22 high 29 precipitation 55%.

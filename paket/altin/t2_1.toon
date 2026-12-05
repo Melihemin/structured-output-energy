@@ -1,0 +1,7 @@
+name: Lenovo ThinkPad X1 Carbon
+price: 1349
+category: computers
+specs[3]{name,value}:
+  display size,14 inch
+  processor,Intel Core Ultra 7
+  weight,1.12 kg

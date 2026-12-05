@@ -1,0 +1,26 @@
+Read the text below and extract the product as a record with the fields name, price, category and specs, where specs is a list of records with the fields name and value, and each spec value is copied as text, including any unit.
+
+Format: TONL (Token-Optimized Notation Language), first line #version 1.0.
+An object is name{key1,key2}: with key: value lines indented by two spaces; a list of objects is name[count]{key1,key2}: with one comma-separated row per item.
+Keys are in alphabetical order; an empty list is name[0]: and a list of plain values is name[count]: a,b.
+Top level: root{category,name,price,specs}: starts the object, which is named root.
+
+Example input:
+The Kestrel Ridge 30 is a hiking backpack in the outdoor category, priced at 129.
+It features a volume of 30 liters and a frame material of aluminum.
+
+Example output:
+#version 1.0
+root{category,name,price,specs}:
+  category: outdoor
+  name: Kestrel Ridge 30
+  price: 129
+  specs[2]{name,value}:
+    volume,30 liters
+    frame material,aluminum
+
+Rules: write dates as YYYY-MM-DD, write numeric fields as plain numbers without units, copy text values exactly as they appear in the input, leaving out any a, an or the placed before a value but never removing anything from the value itself, and output only the document with no explanation and no Markdown code fences.
+
+Input:
+The Bosch Serie 6 is a front-loading washing machine in the home appliances category, priced at 849.
+It comes with a drum capacity of 9 kg, a maximum spin speed of 1400 rpm, an energy class of A, and a noise level of 47 dB.

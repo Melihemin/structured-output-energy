@@ -1,0 +1,23 @@
+<?xml version="1.0" ?>
+<people>
+  <person>
+    <name>Aisha Patel</name>
+    <role>backend engineer</role>
+    <start_date>2026-02-10</start_date>
+  </person>
+  <person>
+    <name>Luca Moretti</name>
+    <role>DevOps engineer</role>
+    <start_date>2026-03-01</start_date>
+  </person>
+  <person>
+    <name>Hannah Schulz</name>
+    <role>security analyst</role>
+    <start_date>2026-04-14</start_date>
+  </person>
+  <person>
+    <name>Kenji Nakamura</name>
+    <role>frontend engineer</role>
+    <start_date>2026-05-20</start_date>
+  </person>
+</people>

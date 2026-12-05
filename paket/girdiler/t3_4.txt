@@ -1,0 +1,4 @@
+Weather report for New York as of 2026-11-03.
+Wind is blowing from the northeast at 32 km/h.
+A red warning for heavy snowfall and a yellow warning for icy roads are in effect.
+Five-day forecast: 2026-11-04 low -2 high 4 precipitation 80%, 2026-11-05 low -4 high 1 precipitation 65%, 2026-11-06 low -1 high 6 precipitation 30%, 2026-11-07 low 2 high 9 precipitation 10%, 2026-11-08 low 3 high 11 precipitation 5%.

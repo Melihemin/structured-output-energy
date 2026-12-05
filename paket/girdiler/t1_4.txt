@@ -1,0 +1,7 @@
+The research department grew significantly this quarter with six additions.
+Samuel Kang joined on 2026-01-19 as a research scientist.
+Fatima Al-Rashid started on 2026-02-04 as a lab technician.
+Tobias Werner came on board on 2026-02-28 as a data engineer.
+Amara Diallo joined on 2026-03-11 as a bioinformatics analyst.
+Yuki Tanaka started on 2026-04-02 as a computational biologist.
+Rosa Fernandez joined on 2026-04-25 as a clinical researcher.

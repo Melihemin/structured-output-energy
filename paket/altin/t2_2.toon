@@ -1,0 +1,8 @@
+name: Bosch Serie 6
+price: 849
+category: home appliances
+specs[4]{name,value}:
+  drum capacity,9 kg
+  maximum spin speed,1400 rpm
+  energy class,A
+  noise level,47 dB

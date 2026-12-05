@@ -1,0 +1,24 @@
+Read the text below and extract the product as a record with the fields name, price, category and specs, where specs is a list of records with the fields name and value, and each spec value is copied as text, including any unit.
+
+Format: TOON (Token-Oriented Object Notation), indented with two spaces.
+An object is written as key: value lines; a list of objects is name[count]{key1,key2}: with one comma-separated row per item.
+Keys follow the field order of the task; an empty list is name: [] and a list of plain values is name[count]: a,b.
+Top level: the fields are at the top of the document, with no wrapper key.
+
+Example input:
+The Kestrel Ridge 30 is a hiking backpack in the outdoor category, priced at 129.
+It features a volume of 30 liters and a frame material of aluminum.
+
+Example output:
+name: Kestrel Ridge 30
+price: 129
+category: outdoor
+specs[2]{name,value}:
+  volume,30 liters
+  frame material,aluminum
+
+Rules: write dates as YYYY-MM-DD, write numeric fields as plain numbers without units, copy text values exactly as they appear in the input, leaving out any a, an or the placed before a value but never removing anything from the value itself, and output only the document with no explanation and no Markdown code fences.
+
+Input:
+The Garmin Fenix 8 is a GPS smartwatch in the wearables category, priced at 799.
+Key specifications are a display size of 1.4 inch, a battery life of 18 days, a water resistance rating of 10 ATM, a weight of 89 g, and a GPS accuracy of 2.5 m.

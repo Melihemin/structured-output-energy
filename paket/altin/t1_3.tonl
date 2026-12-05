@@ -1,0 +1,7 @@
+#version 1.0
+root[5]{name,role,start_date}:
+  Clara Voss,logistics coordinator,2026-01-05
+  Omar Yilmaz,supply chain analyst,2026-02-17
+  Priya Menon,warehouse manager,2026-03-22
+  Daniel Osei,quality control specialist,2026-04-08
+  Elena Kovac,procurement officer,2026-05-30

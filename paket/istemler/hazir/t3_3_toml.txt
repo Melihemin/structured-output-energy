@@ -1,0 +1,58 @@
+Read the text below and extract the weather report as a record with the fields location, wind (with speed_kmh and direction), alerts (a list of alert texts, one item per warning, empty if there are none) and forecast (a list of days with date, low_c, high_c and precip_pct).
+
+Format: TOML 1.0, with a blank line between sections.
+A value is written as key = value; a nested object starts with a [name] header, and each item of a list of objects with a [[name]] header.
+Text values and dates use double quotes, numbers have no quotes, a list of plain values is ["a", "b"] or [], and plain values come before any header.
+Top level: the fields are at the top of the document; wind is a [wind] table and each forecast day a [[forecast]] table.
+
+Example input:
+Weather report for Lisbon as of 2025-03-09.
+Wind is blowing from the southeast at 21 km/h.
+An orange warning for coastal flooding is in effect.
+Five-day forecast: 2025-03-10 low 9 high 16 precipitation 70%, 2025-03-11 low 8 high 14 precipitation 85%, 2025-03-12 low 10 high 17 precipitation 40%, 2025-03-13 low 11 high 19 precipitation 15%, 2025-03-14 low 12 high 20 precipitation 5%.
+
+Example output:
+location = "Lisbon"
+alerts = ["orange warning for coastal flooding"]
+
+[wind]
+speed_kmh = 21
+direction = "southeast"
+
+[[forecast]]
+date = "2025-03-10"
+low_c = 9
+high_c = 16
+precip_pct = 70
+
+[[forecast]]
+date = "2025-03-11"
+low_c = 8
+high_c = 14
+precip_pct = 85
+
+[[forecast]]
+date = "2025-03-12"
+low_c = 10
+high_c = 17
+precip_pct = 40
+
+[[forecast]]
+date = "2025-03-13"
+low_c = 11
+high_c = 19
+precip_pct = 15
+
+[[forecast]]
+date = "2025-03-14"
+low_c = 12
+high_c = 20
+precip_pct = 5
+
+Rules: write dates as YYYY-MM-DD, write numeric fields as plain numbers without units, copy text values exactly as they appear in the input, leaving out any a, an or the placed before a value but never removing anything from the value itself, and output only the document with no explanation and no Markdown code fences.
+
+Input:
+Weather report for Tokyo as of 2026-07-15.
+Wind is blowing from the east at 12 km/h.
+No active weather warnings.
+Five-day forecast: 2026-07-16 low 24 high 33 precipitation 20%, 2026-07-17 low 25 high 35 precipitation 5%, 2026-07-18 low 26 high 34 precipitation 15%, 2026-07-19 low 23 high 31 precipitation 40%, 2026-07-20 low 22 high 29 precipitation 55%.

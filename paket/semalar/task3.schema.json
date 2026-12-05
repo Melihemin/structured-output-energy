@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Gorev 3 - Cok katmanli yapi",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "location",
+    "wind",
+    "alerts",
+    "forecast"
+  ],
+  "properties": {
+    "location": {
+      "type": "string"
+    },
+    "wind": {
+      "type": "object",
+      "required": [
+        "speed_kmh",
+        "direction"
+      ],
+      "properties": {
+        "speed_kmh": {
+          "type": "number"
+        },
+        "direction": {
+          "type": "string"
+        }
+      }
+    },
+    "alerts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "forecast": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": [
+          "date",
+          "low_c",
+          "high_c",
+          "precip_pct"
+        ],
+        "properties": {
+          "date": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "low_c": {
+            "type": "number"
+          },
+          "high_c": {
+            "type": "number"
+          },
+          "precip_pct": {
+            "type": "number"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+#version 1.0
+root{category,name,price,specs}:
+  category: photography
+  name: Sony Alpha 7 IV
+  price: 2499
+  specs[5]{name,value}:
+    sensor resolution,33 MP
+    maximum video resolution,4K
+    battery life,520 shots
+    shutter speed,1/8000 s
+    body weight,658 g

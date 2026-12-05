@@ -1,0 +1,26 @@
+Read the text below and extract the product as a record with the fields name, price, category and specs, where specs is a list of records with the fields name and value, and each spec value is copied as text, including any unit.
+
+Format: YAML 1.1 in block style, indented with two spaces.
+An object is written as key: value lines, and each list item starts with "- " at the level of its parent key.
+Text that could be read as a date is put in single quotes, and an empty list is written as [].
+Top level: a single object, with no wrapper key.
+
+Example input:
+The Kestrel Ridge 30 is a hiking backpack in the outdoor category, priced at 129.
+It features a volume of 30 liters and a frame material of aluminum.
+
+Example output:
+name: Kestrel Ridge 30
+price: 129
+category: outdoor
+specs:
+- name: volume
+  value: 30 liters
+- name: frame material
+  value: aluminum
+
+Rules: write dates as YYYY-MM-DD, write numeric fields as plain numbers without units, copy text values exactly as they appear in the input, leaving out any a, an or the placed before a value but never removing anything from the value itself, and output only the document with no explanation and no Markdown code fences.
+
+Input:
+The Bosch Serie 6 is a front-loading washing machine in the home appliances category, priced at 849.
+It comes with a drum capacity of 9 kg, a maximum spin speed of 1400 rpm, an energy class of A, and a noise level of 47 dB.

@@ -1,0 +1,41 @@
+<?xml version="1.0" ?>
+<weather>
+  <location>Tokyo</location>
+  <wind>
+    <speed_kmh>12</speed_kmh>
+    <direction>east</direction>
+  </wind>
+  <alerts/>
+  <forecast>
+    <day>
+      <date>2026-07-16</date>
+      <low_c>24</low_c>
+      <high_c>33</high_c>
+      <precip_pct>20</precip_pct>
+    </day>
+    <day>
+      <date>2026-07-17</date>
+      <low_c>25</low_c>
+      <high_c>35</high_c>
+      <precip_pct>5</precip_pct>
+    </day>
+    <day>
+      <date>2026-07-18</date>
+      <low_c>26</low_c>
+      <high_c>34</high_c>
+      <precip_pct>15</precip_pct>
+    </day>
+    <day>
+      <date>2026-07-19</date>
+      <low_c>23</low_c>
+      <high_c>31</high_c>
+      <precip_pct>40</precip_pct>
+    </day>
+    <day>
+      <date>2026-07-20</date>
+      <low_c>22</low_c>
+      <high_c>29</high_c>
+      <precip_pct>55</precip_pct>
+    </day>
+  </forecast>
+</weather>

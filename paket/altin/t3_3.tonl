@@ -1,0 +1,13 @@
+#version 1.0
+root{alerts,forecast,location,wind}:
+  alerts[0]:
+  forecast[5]{date,high_c,low_c,precip_pct}:
+    2026-07-16,33,24,20
+    2026-07-17,35,25,5
+    2026-07-18,34,26,15
+    2026-07-19,31,23,40
+    2026-07-20,29,22,55
+  location: Tokyo
+  wind{direction,speed_kmh}:
+    direction: east
+    speed_kmh: 12

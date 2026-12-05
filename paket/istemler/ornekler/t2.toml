@@ -1,0 +1,11 @@
+name = "Kestrel Ridge 30"
+price = 129
+category = "outdoor"
+
+[[specs]]
+name = "volume"
+value = "30 liters"
+
+[[specs]]
+name = "frame material"
+value = "aluminum"

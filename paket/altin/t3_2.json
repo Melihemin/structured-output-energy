@@ -1,0 +1,42 @@
+{
+  "location": "Berlin",
+  "wind": {
+    "speed_kmh": 18,
+    "direction": "south"
+  },
+  "alerts": [
+    "orange warning for fog"
+  ],
+  "forecast": [
+    {
+      "date": "2026-09-11",
+      "low_c": 8,
+      "high_c": 14,
+      "precip_pct": 50
+    },
+    {
+      "date": "2026-09-12",
+      "low_c": 10,
+      "high_c": 18,
+      "precip_pct": 10
+    },
+    {
+      "date": "2026-09-13",
+      "low_c": 11,
+      "high_c": 19,
+      "precip_pct": 5
+    },
+    {
+      "date": "2026-09-14",
+      "low_c": 7,
+      "high_c": 13,
+      "precip_pct": 70
+    },
+    {
+      "date": "2026-09-15",
+      "low_c": 9,
+      "high_c": 16,
+      "precip_pct": 35
+    }
+  ]
+}

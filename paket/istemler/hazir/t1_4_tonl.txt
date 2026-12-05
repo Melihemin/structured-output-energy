@@ -1,0 +1,28 @@
+Read the text below and extract every person who joined, as a list of records with the fields name, role and start_date.
+
+Format: TONL (Token-Optimized Notation Language), first line #version 1.0.
+An object is name{key1,key2}: with key: value lines indented by two spaces; a list of objects is name[count]{key1,key2}: with one comma-separated row per item.
+Keys are in alphabetical order; an empty list is name[0]: and a list of plain values is name[count]: a,b.
+Top level: root[count]{name,role,start_date}: starts the list, which is named root.
+
+Example input:
+The design studio welcomed two new members this year.
+Grace Lindqvist joined on 2025-06-02 as a graphic designer.
+Hugo Brennan started on 2025-07-14 as a project coordinator.
+
+Example output:
+#version 1.0
+root[2]{name,role,start_date}:
+  Grace Lindqvist,graphic designer,2025-06-02
+  Hugo Brennan,project coordinator,2025-07-14
+
+Rules: write dates as YYYY-MM-DD, write numeric fields as plain numbers without units, copy text values exactly as they appear in the input, leaving out any a, an or the placed before a value but never removing anything from the value itself, and output only the document with no explanation and no Markdown code fences.
+
+Input:
+The research department grew significantly this quarter with six additions.
+Samuel Kang joined on 2026-01-19 as a research scientist.
+Fatima Al-Rashid started on 2026-02-04 as a lab technician.
+Tobias Werner came on board on 2026-02-28 as a data engineer.
+Amara Diallo joined on 2026-03-11 as a bioinformatics analyst.
+Yuki Tanaka started on 2026-04-02 as a computational biologist.
+Rosa Fernandez joined on 2026-04-25 as a clinical researcher.

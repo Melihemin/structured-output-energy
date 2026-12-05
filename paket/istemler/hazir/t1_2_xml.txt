@@ -1,0 +1,35 @@
+Read the text below and extract every person who joined, as a list of records with the fields name, role and start_date.
+
+Format: XML 1.0 with the declaration <?xml version="1.0" ?>, indented with two spaces.
+Each field is an element named after the field; a list is an element that contains one child element per item.
+Values are written as element text without attributes, and an empty list is an empty element.
+Top level: the root element is <people>, and each record is a <person> element.
+
+Example input:
+The design studio welcomed two new members this year.
+Grace Lindqvist joined on 2025-06-02 as a graphic designer.
+Hugo Brennan started on 2025-07-14 as a project coordinator.
+
+Example output:
+<?xml version="1.0" ?>
+<people>
+  <person>
+    <name>Grace Lindqvist</name>
+    <role>graphic designer</role>
+    <start_date>2025-06-02</start_date>
+  </person>
+  <person>
+    <name>Hugo Brennan</name>
+    <role>project coordinator</role>
+    <start_date>2025-07-14</start_date>
+  </person>
+</people>
+
+Rules: write dates as YYYY-MM-DD, write numeric fields as plain numbers without units, copy text values exactly as they appear in the input, leaving out any a, an or the placed before a value but never removing anything from the value itself, and output only the document with no explanation and no Markdown code fences.
+
+Input:
+The engineering department welcomed four new team members this year.
+Aisha Patel joined on 2026-02-10 as a backend engineer.
+Luca Moretti started on 2026-03-01 as a DevOps engineer.
+Hannah Schulz came on board on 2026-04-14 as a security analyst.
+Kenji Nakamura joined on 2026-05-20 as a frontend engineer.

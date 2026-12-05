@@ -1,0 +1,13 @@
+#version 1.0
+root{alerts,forecast,location,wind}:
+  alerts[1]: yellow warning for strong winds
+  forecast[5]{date,high_c,low_c,precip_pct}:
+    2026-10-25,20,14,30
+    2026-10-26,17,12,60
+    2026-10-27,15,11,45
+    2026-10-28,18,13,20
+    2026-10-29,22,15,10
+  location: Istanbul
+  wind{direction,speed_kmh}:
+    direction: northwest
+    speed_kmh: 25

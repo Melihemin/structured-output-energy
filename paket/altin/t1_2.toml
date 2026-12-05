@@ -1,0 +1,19 @@
+[[person]]
+name = "Aisha Patel"
+role = "backend engineer"
+start_date = "2026-02-10"
+
+[[person]]
+name = "Luca Moretti"
+role = "DevOps engineer"
+start_date = "2026-03-01"
+
+[[person]]
+name = "Hannah Schulz"
+role = "security analyst"
+start_date = "2026-04-14"
+
+[[person]]
+name = "Kenji Nakamura"
+role = "frontend engineer"
+start_date = "2026-05-20"

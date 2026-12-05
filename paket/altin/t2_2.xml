@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+<product>
+  <name>Bosch Serie 6</name>
+  <price>849</price>
+  <category>home appliances</category>
+  <specs>
+    <spec>
+      <name>drum capacity</name>
+      <value>9 kg</value>
+    </spec>
+    <spec>
+      <name>maximum spin speed</name>
+      <value>1400 rpm</value>
+    </spec>
+    <spec>
+      <name>energy class</name>
+      <value>A</value>
+    </spec>
+    <spec>
+      <name>noise level</name>
+      <value>47 dB</value>
+    </spec>
+  </specs>
+</product>

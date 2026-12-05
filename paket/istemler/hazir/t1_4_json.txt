@@ -1,0 +1,36 @@
+Read the text below and extract every person who joined, as a list of records with the fields name, role and start_date.
+
+Format: JSON (RFC 8259), indented with two spaces.
+An object is written as {"key": value, ...} and a list as [value, ...]; keys and text values use double quotes.
+Numbers are written without quotes, items are separated by commas, and an empty list is written as [].
+Top level: a list of records, with no wrapper key.
+
+Example input:
+The design studio welcomed two new members this year.
+Grace Lindqvist joined on 2025-06-02 as a graphic designer.
+Hugo Brennan started on 2025-07-14 as a project coordinator.
+
+Example output:
+[
+  {
+    "name": "Grace Lindqvist",
+    "role": "graphic designer",
+    "start_date": "2025-06-02"
+  },
+  {
+    "name": "Hugo Brennan",
+    "role": "project coordinator",
+    "start_date": "2025-07-14"
+  }
+]
+
+Rules: write dates as YYYY-MM-DD, write numeric fields as plain numbers without units, copy text values exactly as they appear in the input, leaving out any a, an or the placed before a value but never removing anything from the value itself, and output only the document with no explanation and no Markdown code fences.
+
+Input:
+The research department grew significantly this quarter with six additions.
+Samuel Kang joined on 2026-01-19 as a research scientist.
+Fatima Al-Rashid started on 2026-02-04 as a lab technician.
+Tobias Werner came on board on 2026-02-28 as a data engineer.
+Amara Diallo joined on 2026-03-11 as a bioinformatics analyst.
+Yuki Tanaka started on 2026-04-02 as a computational biologist.
+Rosa Fernandez joined on 2026-04-25 as a clinical researcher.

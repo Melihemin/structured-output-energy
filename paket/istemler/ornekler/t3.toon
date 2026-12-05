@@ -1,0 +1,11 @@
+location: Lisbon
+wind:
+  speed_kmh: 21
+  direction: southeast
+alerts[1]: orange warning for coastal flooding
+forecast[5]{date,low_c,high_c,precip_pct}:
+  2025-03-10,9,16,70
+  2025-03-11,8,14,85
+  2025-03-12,10,17,40
+  2025-03-13,11,19,15
+  2025-03-14,12,20,5

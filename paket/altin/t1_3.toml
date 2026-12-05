@@ -1,0 +1,24 @@
+[[person]]
+name = "Clara Voss"
+role = "logistics coordinator"
+start_date = "2026-01-05"
+
+[[person]]
+name = "Omar Yilmaz"
+role = "supply chain analyst"
+start_date = "2026-02-17"
+
+[[person]]
+name = "Priya Menon"
+role = "warehouse manager"
+start_date = "2026-03-22"
+
+[[person]]
+name = "Daniel Osei"
+role = "quality control specialist"
+start_date = "2026-04-08"
+
+[[person]]
+name = "Elena Kovac"
+role = "procurement officer"
+start_date = "2026-05-30"

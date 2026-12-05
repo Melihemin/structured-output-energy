@@ -1,0 +1,28 @@
+Read the text below and extract every person who joined, as a list of records with the fields name, role and start_date.
+
+Format: YAML 1.1 in block style, indented with two spaces.
+An object is written as key: value lines, and each list item starts with "- " at the level of its parent key.
+Text that could be read as a date is put in single quotes, and an empty list is written as [].
+Top level: a list of records, with no wrapper key.
+
+Example input:
+The design studio welcomed two new members this year.
+Grace Lindqvist joined on 2025-06-02 as a graphic designer.
+Hugo Brennan started on 2025-07-14 as a project coordinator.
+
+Example output:
+- name: Grace Lindqvist
+  role: graphic designer
+  start_date: '2025-06-02'
+- name: Hugo Brennan
+  role: project coordinator
+  start_date: '2025-07-14'
+
+Rules: write dates as YYYY-MM-DD, write numeric fields as plain numbers without units, copy text values exactly as they appear in the input, leaving out any a, an or the placed before a value but never removing anything from the value itself, and output only the document with no explanation and no Markdown code fences.
+
+Input:
+The engineering department welcomed four new team members this year.
+Aisha Patel joined on 2026-02-10 as a backend engineer.
+Luca Moretti started on 2026-03-01 as a DevOps engineer.
+Hannah Schulz came on board on 2026-04-14 as a security analyst.
+Kenji Nakamura joined on 2026-05-20 as a frontend engineer.

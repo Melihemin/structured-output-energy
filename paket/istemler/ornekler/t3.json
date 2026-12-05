@@ -1,0 +1,42 @@
+{
+  "location": "Lisbon",
+  "wind": {
+    "speed_kmh": 21,
+    "direction": "southeast"
+  },
+  "alerts": [
+    "orange warning for coastal flooding"
+  ],
+  "forecast": [
+    {
+      "date": "2025-03-10",
+      "low_c": 9,
+      "high_c": 16,
+      "precip_pct": 70
+    },
+    {
+      "date": "2025-03-11",
+      "low_c": 8,
+      "high_c": 14,
+      "precip_pct": 85
+    },
+    {
+      "date": "2025-03-12",
+      "low_c": 10,
+      "high_c": 17,
+      "precip_pct": 40
+    },
+    {
+      "date": "2025-03-13",
+      "low_c": 11,
+      "high_c": 19,
+      "precip_pct": 15
+    },
+    {
+      "date": "2025-03-14",
+      "low_c": 12,
+      "high_c": 20,
+      "precip_pct": 5
+    }
+  ]
+}

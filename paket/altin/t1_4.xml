@@ -1,0 +1,33 @@
+<?xml version="1.0" ?>
+<people>
+  <person>
+    <name>Samuel Kang</name>
+    <role>research scientist</role>
+    <start_date>2026-01-19</start_date>
+  </person>
+  <person>
+    <name>Fatima Al-Rashid</name>
+    <role>lab technician</role>
+    <start_date>2026-02-04</start_date>
+  </person>
+  <person>
+    <name>Tobias Werner</name>
+    <role>data engineer</role>
+    <start_date>2026-02-28</start_date>
+  </person>
+  <person>
+    <name>Amara Diallo</name>
+    <role>bioinformatics analyst</role>
+    <start_date>2026-03-11</start_date>
+  </person>
+  <person>
+    <name>Yuki Tanaka</name>
+    <role>computational biologist</role>
+    <start_date>2026-04-02</start_date>
+  </person>
+  <person>
+    <name>Rosa Fernandez</name>
+    <role>clinical researcher</role>
+    <start_date>2026-04-25</start_date>
+  </person>
+</people>
